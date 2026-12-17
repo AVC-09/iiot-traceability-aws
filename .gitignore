@@ -1,3 +1,9 @@
+# Certificate files
+edge-simulator/certs/
+# Python virtual environment and environment variable files
+edge-simulator/.venv/
+edge-simulator/.env
+
 # Local .terraform directories
 .terraform/
 
