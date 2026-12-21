@@ -170,3 +170,6 @@ resource "aws_iot_topic_rule" "iot_to_sqs_dlq_rule" {
     }
   }
 }
+
+
+
