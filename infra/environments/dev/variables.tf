@@ -19,9 +19,3 @@ variable "line_name" {
   description = "Name of the packaging line"
   type        = string
 }
-
-variable "encode_payload_dlq" {
-  description = "Whether to encode the payload sent to the DLQ"
-  type        = bool
-  default     = false
-}
